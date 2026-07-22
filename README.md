@@ -133,6 +133,25 @@ Apache License 2.0 (see `LICENSE`). See `NOTICE` for per-partner attribution
 repository: nothing here constitutes investment, legal, tax, or accounting
 advice.
 
+## MCP Connectors
+
+`.mcp.json` in the repo root wires up 12 financial-data MCP servers that the
+skills can call for real-time data — Daloopa, Morningstar, S&P Global (Kensho),
+FactSet, Moody's, MT Newswires, Aiera, LSEG, PitchBook, Chronograph, Egnyte,
+and Box.
+
+Every one of these requires a paid subscription or OAuth-issued API key from
+the provider. Claude Code will attempt to connect each on session start:
+- If you have credentials, the provider's OAuth flow (or a token in the
+  server's headers) will authorize the connection and its tools appear in the
+  session.
+- If you don't, the connection fails silently and the other servers keep
+  working.
+
+Also: the connections initialize when Claude Code loads the project — a
+session already running when `.mcp.json` was added won't pick them up until
+restart.
+
 ## Usage
 
 Each `skills/<category>/<skill-name>/` directory is a self-contained
