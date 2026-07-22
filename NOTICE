@@ -1,0 +1,18 @@
+This repository redistributes Agent Skills originally published by Anthropic
+in the "financial-services" repository:
+
+  https://github.com/anthropics/financial-services
+
+Source commit: see `SOURCE_COMMIT` in this directory.
+
+Licensing:
+- All skills are licensed under the Apache License, Version 2.0 (see LICENSE).
+- Skills under `skills/lseg/` are authored by London Stock Exchange Group (LSEG).
+- Skills under `skills/spglobal/` are authored by Kensho Technologies, LLC
+  (an S&P Global company); see `skills/spglobal/LICENSE` for their copyright notice.
+- All other skills are copyright Anthropic, PBC.
+
+Nothing in this repository constitutes investment, legal, tax, or accounting
+advice. These skills draft analyst work product for review by a qualified
+professional; verify outputs and confirm compliance with applicable laws and
+regulations before use.
