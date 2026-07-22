@@ -136,6 +136,11 @@ advice.
 ## Usage
 
 Each `skills/<category>/<skill-name>/` directory is a self-contained
-[Agent Skill](https://docs.claude.com/en/docs/build-with-claude/agent-skills) —
-drop the ones you want into a project's `.claude/skills/` directory, or
-package a category as a Claude Code plugin, to make them available to Claude.
+[Agent Skill](https://docs.claude.com/en/docs/build-with-claude/agent-skills).
+`skills/` is the categorized, human-browsable copy documented above.
+
+`.claude/skills/` holds the same 66 skills flattened one level (the layout
+Claude Code actually scans for project-level skills — `.claude/skills/<name>/SKILL.md`).
+Open this repo as a Claude Code project (or start a new session in it) and
+they'll appear in the available-skills list automatically; a session already
+running when these were added won't pick them up until it restarts.
